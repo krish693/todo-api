@@ -217,7 +217,7 @@ Through this project, I explored:
 Computer Science Student | Full Stack Developer | Problem Solver
 
 - GitHub: [@krish693](https://github.com/krish693)
-- Portfolio: [Visit My Portfolio](https://portfolio-taupe-six-03cb19m7j.vercel.app/)
+- Portfolio: [Visit My Portfolio](https://portfolio-taupe-six-o3cb19m7tj.vercel.app/)
 
 ---
 
